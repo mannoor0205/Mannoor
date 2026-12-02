@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    .child{
+        width:900px;
+        height:100px;
+        background-color:pink;
+        border:2px solid palevioletred;
+       /* transition-property: width;
+        transition-duration: 12s;
+       transition-delay: 3s;*/
+       transition: width 10s ease-in-out 2s;
+    }
+    .child:hover{
+        /*transform:rotate(45deg);*/
+        width:300px;
+       
+    }
+    </style>
+</body>
+<div class="child">box1</div>
+</html>
