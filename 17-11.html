@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Bouncing Ball</title>
+  <link rel="stylesheet" href="https://cloudflare.com" />
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .ball {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      background: red;
+      border-radius: 50%;
+      animation-name: dropBounce;
+      --animate-duration: 1.5s;
+    }
+
+    @keyframes dropBounce {
+      0%, 100% {
+        top: 0;
+        transform: translateY(0);
+      }
+      50% {
+        top: 100%;
+        transform: translateY(-100%);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ball animate__animated animate__bounce"></div>
+</body>
+</html>

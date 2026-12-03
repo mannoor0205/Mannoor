@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pink Rotating Flower</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(
+                90deg, #d6f0f5, #fce4ec, #d9f5e9
+            );
+        }
+
+        .flower {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            animation: rotate 6s linear infinite;
+        }
+
+        .petal {
+            position: absolute;
+            width: 85px;
+            height: 85px;
+            background: #ff91b8;
+            border-radius: 50%;
+        
+        }
+
+        .p1 {
+            top: 0;
+            left: 47px;
+        }
+
+        .p2 {
+            top: 47px;
+            right: 0;
+        }
+
+        .p3 {
+            bottom: 0;
+            left: 47px;
+        }
+
+        .p4 {
+            top: 47px;
+            left: 0;
+        }
+
+        .center {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: #ffeb3b;
+            border-radius: 50%;
+            top: 60px;
+            left: 60px;
+            z-index: 2;
+          
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+       
+    
+
+    </style>
+</head>
+
+<body>
+
+    <div class="flower">
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+        <div class="petal p4"></div>
+        <div class="center"></div>
+    </div>
+
+</body>
+</html>
